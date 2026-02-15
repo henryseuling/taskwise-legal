@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — TaskWise AI</title>
+    <style>
+        :root {
+            --bg: #0E0E10;
+            --surface: #1A1A1E;
+            --text: #E8E4DF;
+            --text-secondary: #9A9590;
+            --accent: #F4F1EC;
+            --border: #2A2A2E;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 0 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 0 80px;
+        }
+        h1 {
+            font-family: 'New York', 'Georgia', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+        .effective-date {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-family: 'New York', 'Georgia', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--accent);
+            margin-top: 36px;
+            margin-bottom: 12px;
+        }
+        p {
+            margin-bottom: 16px;
+            font-size: 15px;
+            color: var(--text);
+        }
+        ul {
+            margin: 0 0 16px 20px;
+            font-size: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .summary-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 36px;
+        }
+        .summary-box p {
+            margin-bottom: 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg: #FFFFFF;
+                --surface: #F5F5F7;
+                --text: #1D1D1F;
+                --text-secondary: #6E6E73;
+                --accent: #1D1D1F;
+                --border: #D2D2D7;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">Effective date: February 15, 2026</p>
+
+        <div class="summary-box">
+            <p><strong>The short version:</strong> TaskWise AI keeps your data on your device. Your tasks, notes, and profile never leave your phone except when you chat with the AI assistant, which routes through our secure proxy. We don't sell your data, we don't run ads, and we don't track you across apps.</p>
+        </div>
+
+        <h2>1. Who We Are</h2>
+        <p>TaskWise AI ("the App") is an iOS task management application developed by Henry Seuling ("we," "us," or "our"). This policy explains how the App handles your information.</p>
+
+        <h2>2. Data That Stays on Your Device</h2>
+        <p>The majority of your data is stored locally on your device using Apple's SwiftData framework and is never transmitted to any server. This includes:</p>
+        <ul>
+            <li>Tasks, subtasks, and their properties (titles, categories, urgency, deadlines, notes, completion status)</li>
+            <li>Chat conversation history</li>
+            <li>Notes and scratchpad content</li>
+            <li>Your onboarding profile (role, responsibilities, productivity preferences)</li>
+            <li>Behavioral insights learned from your usage patterns</li>
+            <li>Category configurations and usage counts</li>
+            <li>Daily summary statistics and streak data</li>
+            <li>Notification and reminder preferences</li>
+        </ul>
+
+        <h2>3. Data That Is Transmitted</h2>
+        <p>When you send a message in the chat, the following data is transmitted to process your request:</p>
+        <ul>
+            <li><strong>Chat messages</strong> — Your message text and a limited window of recent conversation history are sent to our secure proxy server for AI processing.</li>
+            <li><strong>Task context</strong> — A summary of your active tasks (titles, categories, urgency levels, deadlines) is included so the AI can give relevant responses. The amount of context varies by message type to minimize data transmission.</li>
+            <li><strong>Calendar summary</strong> — If you have granted calendar access, a summary of today's events (titles and times) may be included for scheduling-aware responses. Raw calendar data is not stored on any server.</li>
+        </ul>
+
+        <h2>4. How AI Processing Works</h2>
+        <p>Chat messages are routed through a Cloudflare Worker proxy server that we operate. This proxy forwards your request to Anthropic's Claude API for natural language processing. Here is how this works:</p>
+        <ul>
+            <li>The proxy authenticates your request using a session token and enforces per-user rate limits.</li>
+            <li>Neither our proxy nor Anthropic retains your conversation data after processing the request. Messages are processed in real time and not stored on any server.</li>
+            <li>Anthropic's data usage policy for API customers states that API inputs and outputs are not used to train their models. You can review their policy at <a href="https://www.anthropic.com/policies">anthropic.com/policies</a>.</li>
+        </ul>
+
+        <h2>5. Authentication</h2>
+        <p>TaskWise AI uses Sign in with Apple for account authentication. When you sign in:</p>
+        <ul>
+            <li>Apple provides us with an opaque user identifier. We do not receive your real email address unless you choose to share it.</li>
+            <li>Your Apple identity token is validated once by our proxy server, which issues a session token stored securely in your device's Keychain.</li>
+            <li>We do not store your Apple credentials on our servers. The session token has a 30-day rolling expiry and is refreshed automatically on use.</li>
+        </ul>
+
+        <h2>6. Subscriptions and Payments</h2>
+        <p>Subscriptions are handled entirely by Apple through StoreKit 2. We do not collect, process, or store any payment information (credit card numbers, billing addresses, etc.). Apple manages all transaction processing and billing. Our proxy server validates subscription receipts with Apple to verify entitlements, but does not store payment details.</p>
+
+        <h2>7. Calendar Access</h2>
+        <p>If you grant calendar permission, the App reads your calendar events using Apple's EventKit framework to provide scheduling-aware task prioritization. Calendar data is read locally on your device and is not uploaded to any server except as a brief summary in chat context (event titles and times for today) when relevant to your message.</p>
+
+        <h2>8. Notifications</h2>
+        <p>TaskWise AI uses local notifications (via Apple's UserNotifications framework) for task reminders and daily planning prompts. These notifications are scheduled and delivered entirely on your device. No notification data is sent to external servers.</p>
+
+        <h2>9. Data Export and Deletion</h2>
+        <p>You can export your task and note data as CSV files at any time from the Settings screen. You can delete all your data from within the App using the data management options in Settings. Since your data is stored on-device, deleting the App also removes all local data. Signing out clears your session token and queued messages.</p>
+
+        <h2>10. Analytics and Tracking</h2>
+        <p>TaskWise AI does not include any third-party analytics SDKs, advertising frameworks, or cross-app tracking tools. We do not collect device identifiers, IP addresses, or usage telemetry beyond what is described in this policy. We do not use cookies or web tracking technologies.</p>
+
+        <h2>11. Children's Privacy</h2>
+        <p>TaskWise AI is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can take appropriate action.</p>
+
+        <h2>12. International Users (GDPR/CCPA)</h2>
+        <p>Since the vast majority of your data remains on your device, there is minimal cross-border data transfer. When chat messages are processed, they are routed through Cloudflare's network to Anthropic's API. Both Cloudflare and Anthropic maintain appropriate data protection measures.</p>
+        <p>Under the GDPR and CCPA, you have the right to access, correct, delete, and export your personal data. Because your data is stored locally on your device, you can exercise these rights directly through the App's Settings without needing to contact us. We do not sell your personal information to third parties.</p>
+
+        <h2>13. Data Security</h2>
+        <p>We protect your data through several measures: session tokens are stored in the iOS Keychain (hardware-encrypted storage), all network communication uses HTTPS/TLS encryption, our proxy server enforces authentication and rate limiting, and on-device data benefits from iOS's built-in data protection (file-level encryption tied to your device passcode).</p>
+
+        <h2>14. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the App or by updating the effective date at the top of this page. Your continued use of the App after changes become effective constitutes acceptance of the updated policy.</p>
+
+        <h2>15. Contact</h2>
+        <p>If you have questions about this Privacy Policy or your data, you can reach us at <a href="mailto:henryseuling@gmail.com">henryseuling@gmail.com</a>.</p>
+
+        <div class="footer">
+            <p>&copy; 2026 Henry Seuling. TaskWise AI.</p>
+        </div>
+    </div>
+</body>
+</html>
